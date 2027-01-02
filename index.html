@@ -229,6 +229,31 @@ footer a {display:inline-flex;align-items:center;gap:5px;white-space:nowrap;colo
 @media(prefers-reduced-motion:reduce) {
   *,*:before,*:after {transition:none!important;animation:none!important;transform:none!important}
 }
+/* Finalists Full 10-Page Storefronts */
+.finalists {margin:26px 0 36px;padding:22px;border-radius:22px;border:1px solid rgba(255,255,255,.14);background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));backdrop-filter:blur(14px)}
+.finalists-head {display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+.finalists-eyebrow {display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#57efa6;padding:5px 10px;border-radius:999px;background:rgba(87,239,166,.12);border:1px solid rgba(87,239,166,.32);margin-bottom:8px}
+.finalists-head h2 {font-size:clamp(22px,2.8vw,32px);line-height:1.05;letter-spacing:-.03em;margin:0}
+.finalists-head p {margin:4px 0 0;opacity:.76;font-size:14px;max-width:560px}
+.finalists-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.f-card {position:relative;display:flex;flex-direction:column;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.14);background:rgba(14,13,22,.78);transition:transform .28s cubic-bezier(.22,1,.36,1),border-color .28s ease,box-shadow .28s ease}
+.f-card:hover {transform:translateY(-4px);border-color:var(--fc,#fff39c);box-shadow:0 20px 44px -18px var(--fg,rgba(255,243,156,.35))}
+.f-thumb {position:relative;aspect-ratio:16/9;overflow:hidden;display:block;border-bottom:1px solid rgba(255,255,255,.1)}
+.f-thumb img {width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s cubic-bezier(.22,1,.36,1)}
+.f-card:hover .f-thumb img {transform:scale(1.04)}
+.f-badge {position:absolute;top:12px;left:12px;padding:5px 10px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;background:#0a0a0f;color:var(--fc,#fff39c);border:1px solid var(--fc,#fff39c)}
+.f-body {padding:18px;display:flex;flex-direction:column;gap:12px;flex:1}
+.f-top {display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.f-top h3 {margin:0;font-size:21px;letter-spacing:-.025em}
+.f-top p {margin:4px 0 0;font-size:13px;opacity:.76;line-height:1.45}
+.f-launch {display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 16px;border-radius:12px;font-weight:800;font-size:13.5px;background:var(--fc,#fff39c);color:#0b0a0e;text-decoration:none;transition:transform .18s ease,filter .18s ease}
+.f-launch:hover {transform:translateY(-1px);filter:brightness(1.06)}
+.f-routes {display:flex;flex-wrap:wrap;gap:6px;padding-top:2px}
+.f-routes a {font-size:11.5px;font-weight:700;padding:5px 9px;border-radius:8px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.04);color:rgba(255,255,255,.86);text-decoration:none;transition:background .15s ease,border-color .15s ease,color .15s ease}
+.f-routes a:hover {background:var(--fc,#fff39c);border-color:var(--fc,#fff39c);color:#0b0a0e}
+.archive-label {display:flex;align-items:center;gap:10px;margin:8px 0 14px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.62}
+.archive-label::after {content:"";flex:1;height:1px;background:rgba(255,255,255,.14)}
+@media(max-width:780px) {.finalists{padding:16px}.finalists-grid{grid-template-columns:1fr}}
 </style>
 <!-- Copyright 2022 The Inter Project Authors (https://github.com/rsms/inter-tight)
 
@@ -459,8 +484,75 @@ OTHER DEALINGS IN THE FONT SOFTWARE. -->
       </g>
       <path fill="currentColor" d="M15 1Q16 13 28 14Q16 15 15 27Q14 15 2 14Q14 13 15 1ZM105 63Q106 72 115 73Q106 74 105 83Q104 74 95 73Q104 72 105 63Z"/>
     </svg></span> <span class="last">for Babajee.</span></h1>
-    <p>Open any world to explore a fully interactive, animated storefront prototype.</p>
+    <p>Two complete 10-page finalist storefronts ready for pitch review — plus all 9 interactive concept worlds below.</p>
   </div>
+
+  <section class="finalists" aria-label="Finalist full multi-page websites">
+    <div class="finalists-head">
+      <div>
+        <span class="finalists-eyebrow">✦ Selected Finalists · Full 10-Page Websites</span>
+        <h2>Complete E-Commerce Journeys</h2>
+        <p>Home, Shop All with faceted filters, 20 dedicated PDPs with pincode ETA &amp; India Legal Metrology, Kit Studio, Brands, Full Cart, 3-Step UPI/COD Checkout, Order Tracker, About &amp; FAQ.</p>
+      </div>
+    </div>
+    <div class="finalists-grid">
+      <article class="f-card" style="--fc:#fff39c;--fg:rgba(255,243,156,.34)">
+        <a class="f-thumb" href="bento/index.html">
+          <img src="previews/00-pop-bento.webp" alt="Pop Bento Full Website preview" loading="eager">
+          <span class="f-badge">Full Site · 10 Pages · 20 SKUs</span>
+        </a>
+        <div class="f-body">
+          <div class="f-top">
+            <div>
+              <h3>Pop Bento — Full Storefront</h3>
+              <p>Sunlit butter-yellow neo-brutalist flagship with mint/lilac/tangerine bento hero, GSAP Flip filters, fly-to-bag arc, 3-tier INR rewards &amp; full checkout.</p>
+            </div>
+          </div>
+          <a class="f-launch" href="bento/index.html">Launch Pop Bento Website ↗</a>
+          <div class="f-routes" aria-label="Pop Bento quick links">
+            <a href="bento/shop.html">Shop All</a>
+            <a href="bento/product.html">Product Page</a>
+            <a href="bento/kit.html">Kit Builder</a>
+            <a href="bento/brands.html">Brands</a>
+            <a href="bento/cart.html">Cart</a>
+            <a href="bento/checkout.html">Checkout</a>
+            <a href="bento/account.html">Orders</a>
+            <a href="bento/about.html">Discreet Pack</a>
+            <a href="bento/support.html">FAQ</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="f-card" style="--fc:#fad3ba;--fg:rgba(250,211,186,.36)">
+        <a class="f-thumb" href="tabletop/index.html">
+          <img src="previews/08-tabletop-receipt.webp" alt="Tabletop Receipt Full Website preview" loading="eager">
+          <span class="f-badge">Full Site · 10 Pages · 20 SKUs</span>
+        </a>
+        <div class="f-body">
+          <div class="f-top">
+            <div>
+              <h3>Tabletop Receipt — Full Storefront</h3>
+              <p>Sunlit peach desk with peelable pastel sticky-note navigation, flat-lay product spreads, punched kraft tags &amp; live printing thermal receipt bag.</p>
+            </div>
+          </div>
+          <a class="f-launch" href="tabletop/index.html">Launch Tabletop Website ↗</a>
+          <div class="f-routes" aria-label="Tabletop Receipt quick links">
+            <a href="tabletop/shop.html">Shop All</a>
+            <a href="tabletop/product.html">Product Page</a>
+            <a href="tabletop/kit.html">Kit Studio</a>
+            <a href="tabletop/brands.html">Brands</a>
+            <a href="tabletop/cart.html">Receipt Bag</a>
+            <a href="tabletop/checkout.html">Checkout</a>
+            <a href="tabletop/account.html">Orders</a>
+            <a href="tabletop/about.html">Discreet Pack</a>
+            <a href="tabletop/support.html">FAQ</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <div class="archive-label">Concept Archive — All 9 Interactive Prototypes</div>
   <div class="filters" role="group" aria-label="Filter by vibe">
     <button class="filter" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#spark"/></svg>All 9</button>
     <button class="filter" aria-pressed="false" style="--g:#ff97c7"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.7"/><path d="M8 14q4 6 8 0M9 8v2m6-2v2"/></svg>Playful &amp; Pop</button>
